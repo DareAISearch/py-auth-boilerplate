@@ -13,3 +13,6 @@ coverage/
 htmlcov/
 .env
 *.log
+# Local env files: secrets and backups (never commit)
+.env.*
+!.env.example
